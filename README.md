@@ -105,7 +105,7 @@ devtest only reads data and writes nothing to the ECU. It checks:
 - the VIN (a multi-frame response),
 - sending long messages from 8 to 2100 bytes (harmless requests that the ECU rejects).
 
-A good result ends with `6 von 6 Groessen beantwortet` (6 of 6 sizes answered).
+A good result ends with `6 of 6 sizes answered`.
 
 ---
 
